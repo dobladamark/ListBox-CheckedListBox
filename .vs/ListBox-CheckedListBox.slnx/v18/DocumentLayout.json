@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\My Files\\Programming\\CSharp\\Personal Projects\\ListBox-CheckedListBox\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F60FD683-2E7B-4FFD-8A48-AB02A99E9E7B}|ListBox-CheckedListBox\\ListBox-CheckedListBox.csproj|c:\\my files\\programming\\csharp\\personal projects\\listbox-checkedlistbox\\listbox-checkedlistbox\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F60FD683-2E7B-4FFD-8A48-AB02A99E9E7B}|ListBox-CheckedListBox\\ListBox-CheckedListBox.csproj|solutionrelative:listbox-checkedlistbox\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F60FD683-2E7B-4FFD-8A48-AB02A99E9E7B}|ListBox-CheckedListBox\\ListBox-CheckedListBox.csproj|c:\\my files\\programming\\csharp\\personal projects\\listbox-checkedlistbox\\listbox-checkedlistbox\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F60FD683-2E7B-4FFD-8A48-AB02A99E9E7B}|ListBox-CheckedListBox\\ListBox-CheckedListBox.csproj|solutionrelative:listbox-checkedlistbox\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\My Files\\Programming\\CSharp\\Personal Projects\\ListBox-CheckedListBox\\ListBox-CheckedListBox\\Form1.cs",
+              "RelativeDocumentMoniker": "ListBox-CheckedListBox\\Form1.cs",
+              "ToolTip": "C:\\My Files\\Programming\\CSharp\\Personal Projects\\ListBox-CheckedListBox\\ListBox-CheckedListBox\\Form1.cs",
+              "RelativeToolTip": "ListBox-CheckedListBox\\Form1.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAASwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T04:47:25.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\My Files\\Programming\\CSharp\\Personal Projects\\ListBox-CheckedListBox\\ListBox-CheckedListBox\\Form1.cs",
+              "RelativeDocumentMoniker": "ListBox-CheckedListBox\\Form1.cs",
+              "ToolTip": "C:\\My Files\\Programming\\CSharp\\Personal Projects\\ListBox-CheckedListBox\\ListBox-CheckedListBox\\Form1.cs [Design]",
+              "RelativeToolTip": "ListBox-CheckedListBox\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T04:45:03.899Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
